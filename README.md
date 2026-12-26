@@ -84,7 +84,7 @@ Set `draft: true` to hide an entry without deleting it (works for papers, projec
 
 ### A project
 
-`src/content/projects/<slug>.md`: the Markdown body is the description on the projects page, and `summary` is the shorter text on the home page. Projects are sorted by `order`. `media` is an image (same fields as above) or an abstract placeholder:
+`src/content/projects/<slug>.md`: the Markdown body is the description on the projects page, and `summary` is the shorter text on the home page. Projects are sorted by `order`; the home page shows the first three with `featured: true` (`projectsLimit` in `src/site.config.ts`). `media` is an image (same fields as above) or an abstract placeholder:
 
 ```yaml
 media:

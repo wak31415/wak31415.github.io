@@ -20,4 +20,6 @@ export const site = {
   ],
   /** Number of news items on the overview page. */
   newsLimit: 5,
+  /** Number of featured projects on the overview page. */
+  projectsLimit: 3,
 };

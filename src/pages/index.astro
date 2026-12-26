@@ -12,7 +12,7 @@ const home = await getPage("home");
 const { Content: Bio } = await render(home);
 const news = (await getNews()).slice(0, site.newsLimit);
 const papers = (await getPapers()).filter((paper) => paper.data.featured);
-const projects = (await getProjects()).filter((project) => project.data.featured);
+const projects = (await getProjects()).filter((project) => project.data.featured).slice(0, site.projectsLimit);
 ---
 
 <Base>
